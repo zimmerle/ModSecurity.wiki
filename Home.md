@@ -1,39 +1,3 @@
-## RblProvider
-
-#### Description
-
-Looks up the input value in the RBL (real-time block list) given as
-parameter. The parameter can be an IPv4 address or a hostname.
-
-
-&#x2718; Does not macro expansion
-
-
-#### Syntax
-
-```
-@rbl service uri
-```
-
-#### Examples
-
- - Detect 15 or fewer headers in a request
-```
- SecRule &REQUEST_HEADERS_NAMES "@le 15" "id:164"
-```
-
-
-#### Notes
-
-- If the RBL used is dnsbl.httpbl.org (Honeypot Project RBL) then the
-SecHttpBlKey directive must specify the user's registered API key.
-- If the RBL used is either multi.uribl.com or zen.spamhaus.org combined
-RBLs, it is possible to also parse the return codes in the last octet
-of the DNS response to identify which specific RBL the IP was found
-in.
-- This operator supports the "capture" action.
-
-
 ## BeginsWith
 
 #### Description
@@ -60,7 +24,8 @@ comparison.
 ```
 
 
-### Contains
+
+## Contains
 
 #### Description
 
@@ -85,7 +50,8 @@ Macro expansion is performed on the parameter string before comparison.
 ```
 
 
-### ContainsWord
+
+## ContainsWord
 
 #### Description
 
@@ -169,7 +135,8 @@ _Showing the first 10 tests
 </details>
 
 
-### DetectSQLi
+
+## DetectSQLi
 
 #### Description
 
@@ -194,7 +161,8 @@ LibInjection to detect SQLi attacks.
 ```
 
 
-### DetectXSS
+
+## DetectXSS
 
 #### Description
 
@@ -219,7 +187,8 @@ to detect XSS attacks.
 ```
 
 
-### EndsWith
+
+## EndsWith
 
 #### Description
 
@@ -244,7 +213,8 @@ Macro expansion is performed on the parameter string before comparison.
 ```
 
 
-### Eq
+
+## Eq
 
 #### Description
 
@@ -276,7 +246,8 @@ parameter string before comparison.
 (i.e a string) this operator will treat that value as 0.
 
 
-### FuzzyHash
+
+## FuzzyHash
 
 #### Description
 
@@ -341,7 +312,8 @@ Implementation at: [src/operators/fuzzy_hash.h](https://github.com/SpiderLabs/Mo
 </details>
 
 
-### Ge
+
+## Ge
 
 #### Description
 
@@ -373,7 +345,8 @@ performed on the parameter string before comparison.
 (i.e a string) this operator will treat that value as 0.
 
 
-### GeoLookup
+
+## GeoLookup
 
 #### Description
 
@@ -460,7 +433,8 @@ Total of 5 tests for this operator. Available at: [geoLookup.json](https://githu
 </details>
 
 
-### GsbLookup
+
+## GsbLookup
 
 #### Description
 
@@ -495,7 +469,8 @@ tx.0 variable.
 ```
 
 
-### Gt
+
+## Gt
 
 #### Description
 
@@ -523,7 +498,8 @@ Detect more than 15 headers in a request
 integer (i.e a string) this operator will treat that value as 0.
 ```
 
-### IpMatch
+
+## IpMatch
 
 #### Description
 
@@ -557,7 +533,8 @@ handle the following formats:
 ```
 
 
-### IpMatchFromFile
+
+## IpMatchFromFile
 
 #### Description
 
@@ -595,7 +572,8 @@ SecRemoteRulesFailAction can be used to configure a warning instead of
 an abort, when the remote content could not be retrieved.
 
 
-### Le
+
+## Le
 
 #### Description
 
@@ -627,7 +605,8 @@ performed on the parameter string before comparison.
 (i.e a string) this operator will treat that value as 0.
 
 
-### Lt
+
+## Lt
 
 #### Description
 
@@ -659,7 +638,8 @@ parameter string before comparison.
 (i.e a string) this operator will treat that value as 0.
 
 
-### NoMatch
+
+## NoMatch
 
 #### Description
 
@@ -680,7 +660,8 @@ Detect 15 or fewer headers in a request
 = SecRule &REQUEST_HEADERS_NAMES "@noMatch" "id:164"
 ```
 
-### PmFromFile
+
+## PmFromFile
 
 #### Description
 
@@ -735,7 +716,45 @@ rules, also add the boundaries where appropriate. You will find a
 complete example in the example.
 
 
-### Rx
+
+## RblProvider
+
+#### Description
+
+Looks up the input value in the RBL (real-time block list) given as
+parameter. The parameter can be an IPv4 address or a hostname.
+
+
+&#x2718; Does not macro expansion
+
+
+#### Syntax
+
+```
+@rbl service uri
+```
+
+#### Examples
+
+ - Detect 15 or fewer headers in a request
+```
+ SecRule &REQUEST_HEADERS_NAMES "@le 15" "id:164"
+```
+
+
+#### Notes
+
+- If the RBL used is dnsbl.httpbl.org (Honeypot Project RBL) then the
+SecHttpBlKey directive must specify the user's registered API key.
+- If the RBL used is either multi.uribl.com or zen.spamhaus.org combined
+RBLs, it is possible to also parse the return codes in the last octet
+of the DNS response to identify which specific RBL the IP was found
+in.
+- This operator supports the "capture" action.
+
+
+
+## Rx
 
 #### Description
 
@@ -863,7 +882,8 @@ Total of 9 tests for this operator. Available at: [rx.json](https://github.com/S
 - This operator supports the "capture" action.
 
 
-### StrEq
+
+## StrEq
 
 #### Description
 
@@ -889,7 +909,8 @@ parameter string before comparison.
 ```
 
 
-### StrMatch
+
+## StrMatch
 
 #### Description
 
@@ -916,7 +937,8 @@ This operator performs much better than a regular expression.
 ```
 
 
-### UnconditionalMatch
+
+## UnconditionalMatch
 
 #### Description
 
@@ -942,7 +964,8 @@ rule.
 ```
 
 
-### ValidateByteRange
+
+## ValidateByteRange
 
 #### Description
 
@@ -991,7 +1014,8 @@ uploaded. However, after the parameters are extracted from such request
 they are checked for a valid range.
 
 
-### ValidateDTD
+
+## ValidateDTD
 
 #### Description
 
@@ -1026,7 +1050,8 @@ This operator matches when the validation fails.
 - You must enable the SecXmlExternalEntity directive.
 
 
-### ValidateHash
+
+## ValidateHash
 
 #### Description
 
@@ -1050,7 +1075,8 @@ Validates REQUEST_URI that contains data protected by the hash engine.
 ```
 
 
-### ValidateSchema
+
+## ValidateSchema
 
 #### Description
 
@@ -1085,7 +1111,8 @@ This operator matches when the validation fails.
 - You must enable the SecXmlExternalEntity directive.
 
 
-### ValidateUrlEncoding
+
+## ValidateUrlEncoding
 
 #### Description
 
@@ -1118,7 +1145,8 @@ ModSecurity will neither validate nor decode such encodings.
 ```
 
 
-### ValidateUtf8Encoding
+
+## ValidateUtf8Encoding
 
 #### Description
 
@@ -1222,7 +1250,8 @@ use UTF-8.
 you can verify the request URI using @validateUtf8Encoding.
 
 
-### VerifyCPF
+
+## VerifyCPF
 
 #### Description
 
@@ -1249,7 +1278,8 @@ positives.
 ```
 
 
-### VerifySSN
+
+## VerifySSN
 
 #### Description
 
@@ -1322,7 +1352,8 @@ Implementation at: [src/operators/verify_ssn.h](https://github.com/SpiderLabs/Mo
 </details>
 
 
-### Within
+
+## Within
 
 #### Description
 
@@ -1406,5 +1437,6 @@ Total of 7 tests for this operator. Available at: [within.json](https://github.c
   parameter. With the imposed delimiters, the rule would check for
   '/range/' when the range header is provided, and therefore would not
   match since '/range/ is not part of the @within parameter.
+
 
 
