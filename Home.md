@@ -1,3 +1,45 @@
+##### Table of Contents
+
+
+Operators
+ - [BeginsWith](#BeginsWith)
+ - [Contains](#Contains)
+ - [ContainsWord](#ContainsWord)
+ - [DetectSQLi](#DetectSQLi)
+ - [DetectXSS](#DetectXSS)
+ - [EndsWith](#EndsWith)
+ - [Eq](#Eq)
+ - [FuzzyHash](#FuzzyHash)
+ - [Ge](#Ge)
+ - [GeoLookup](#GeoLookup)
+ - [GsbLookup](#GsbLookup)
+ - [Gt](#Gt)
+ - [InspectFile](#InspectFile)
+ - [IpMatch](#IpMatch)
+ - [IpMatchFromFile](#IpMatchFromFile)
+ - [Le](#Le)
+ - [Lt](#Lt)
+ - [NoMatch](#NoMatch)
+ - [PmFromFile](#PmFromFile)
+ - [RblProvider](#RblProvider)
+ - [Rx](#Rx)
+ - [StrEq](#StrEq)
+ - [StrMatch](#StrMatch)
+ - [UnconditionalMatch](#UnconditionalMatch)
+ - [ValidateByteRange](#ValidateByteRange)
+ - [ValidateDTD](#ValidateDTD)
+ - [ValidateHash](#ValidateHash)
+ - [ValidateSchema](#ValidateSchema)
+ - [ValidateUrlEncoding](#ValidateUrlEncoding)
+ - [ValidateUtf8Encoding](#ValidateUtf8Encoding)
+ - [VerifyCC](#VerifyCC)
+ - [VerifyCPF](#VerifyCPF)
+ - [VerifySSN](#VerifySSN)
+ - [Within](#Within)
+
+
+
+
 ## BeginsWith
 
 #### Description
