@@ -26,7 +26,7 @@ comparison.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/begins_with.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/begins_with.h) and [src/operators/begins_with.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/begins_with.cc)
 
@@ -101,7 +101,7 @@ Macro expansion is performed on the parameter string before comparison.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/contains.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/contains.h) and [src/operators/contains.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/contains.cc)
 
@@ -268,7 +268,7 @@ LibInjection to detect SQLi attacks.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/detect_sqli.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/detect_sqli.h) and [src/operators/detect_sqli.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/detect_sqli.cc)
 
@@ -336,7 +336,7 @@ to detect XSS attacks.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/detect_xss.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/detect_xss.h) and [src/operators/detect_xss.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/detect_xss.cc)
 
@@ -403,7 +403,7 @@ Macro expansion is performed on the parameter string before comparison.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/ends_with.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/ends_with.h) and [src/operators/ends_with.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/ends_with.cc)
 
@@ -479,7 +479,7 @@ parameter string before comparison.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/eq.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/eq.h) and [src/operators/eq.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/eq.cc)
 
@@ -637,7 +637,7 @@ performed on the parameter string before comparison.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/ge.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/ge.h) and [src/operators/ge.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/ge.cc)
 
@@ -815,7 +815,7 @@ tx.0 variable.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/gsblookup.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/gsblookup.h) and [src/operators/gsblookup.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/gsblookup.cc)
 
@@ -867,7 +867,7 @@ Detect more than 15 headers in a request
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/gt.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/gt.h) and [src/operators/gt.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/gt.cc)
 
@@ -1017,7 +1017,7 @@ decision making using external logic.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/inspect_file.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/inspect_file.h) and [src/operators/inspect_file.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/inspect_file.cc)
 
@@ -1085,7 +1085,7 @@ handle the following formats:
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/ip_match.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/ip_match.h) and [src/operators/ip_match.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/ip_match.cc)
 
@@ -1170,7 +1170,7 @@ data from a file. Can handle the following formats:
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/ip_match_from_file.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/ip_match_from_file.h) and [src/operators/ip_match_from_file.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/ip_match_from_file.cc)
 
@@ -1239,7 +1239,7 @@ performed on the parameter string before comparison.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/le.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/le.h) and [src/operators/le.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/le.cc)
 
@@ -1325,7 +1325,7 @@ parameter string before comparison.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/lt.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/lt.h) and [src/operators/lt.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/lt.cc)
 
@@ -1409,7 +1409,7 @@ Will force the rule to always return false.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/no_match.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/no_match.h) and [src/operators/no_match.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/no_match.cc)
 
@@ -1482,7 +1482,7 @@ anywhere in the target value.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/pm_from_file.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/pm_from_file.h) and [src/operators/pm_from_file.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/pm_from_file.cc)
 
@@ -1582,7 +1582,7 @@ parameter. The parameter can be an IPv4 address or a hostname.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/rbl.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/rbl.h) and [src/operators/rbl.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/rbl.cc)
 
@@ -1785,7 +1785,7 @@ parameter string before comparison.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/str_eq.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/str_eq.h) and [src/operators/str_eq.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/str_eq.cc)
 
@@ -1843,7 +1843,7 @@ This operator performs much better than a regular expression.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/str_match.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/str_match.h) and [src/operators/str_match.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/str_match.cc)
 
@@ -1900,7 +1900,7 @@ rule.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/unconditional_match.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/unconditional_match.h) and [src/operators/unconditional_match.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/unconditional_match.cc)
 
@@ -1974,7 +1974,7 @@ used as an evasion technique.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/validate_byte_range.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_byte_range.h) and [src/operators/validate_byte_range.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_byte_range.cc)
 
@@ -2072,7 +2072,7 @@ This operator matches when the validation fails.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/validate_dtd.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_dtd.h) and [src/operators/validate_dtd.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_dtd.cc)
 
@@ -2139,7 +2139,7 @@ Validates REQUEST_URI that contains data protected by the hash engine.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/validate_hash.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_hash.h) and [src/operators/validate_hash.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_hash.cc)
 
@@ -2198,7 +2198,7 @@ This operator matches when the validation fails.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/validate_schema.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_schema.h) and [src/operators/validate_schema.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_schema.cc)
 
@@ -2275,7 +2275,7 @@ ModSecurity will neither validate nor decode such encodings.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/validate_url_encoding.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_url_encoding.h) and [src/operators/validate_url_encoding.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/validate_url_encoding.cc)
 
@@ -2464,7 +2464,7 @@ with the Luhn algorithm calculation to minimize false positives.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/verify_cc.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/verify_cc.h) and [src/operators/verify_cc.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/verify_cc.cc)
 
@@ -2553,7 +2553,7 @@ positives.
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/verify_cpf.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/verify_cpf.h) and [src/operators/verify_cpf.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/verify_cpf.cc)
 
@@ -2685,7 +2685,7 @@ SecRule REQUEST_METHOD "!@within GET,POST,HEAD"
 
 #### Details
 
-None<details><summary>Version history</summary>
+ <details><summary>Version history</summary>
 
 Implementation at: [src/operators/within.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/within.h) and [src/operators/within.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/operators/within.cc)
 
