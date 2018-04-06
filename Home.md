@@ -68,9 +68,6 @@ Total of 6 tests for this operator. Available at: [beginsWith.json](https://gith
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -150,9 +147,6 @@ Total of 10 tests for this operator. Available at: [contains.json](https://githu
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -235,9 +229,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -303,9 +294,6 @@ Total of 3 tests for this operator. Available at: [detectSQLi.json](https://gith
 
 | Input | Parameter | Result |
 |:----:|:---:|:---:|
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -370,9 +358,6 @@ Total of 3 tests for this operator. Available at: [detectXSS.json](https://githu
 
 | Input | Parameter | Result |
 |:----:|:---:|:---:|
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -445,9 +430,6 @@ Total of 7 tests for this operator. Available at: [endsWith.json](https://github
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -525,9 +507,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -597,9 +576,6 @@ Implementation at: [src/operators/fuzzy_hash.h](https://github.com/SpiderLabs/Mo
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -684,9 +660,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -772,9 +745,6 @@ Total of 5 tests for this operator. Available at: [geoLookup.json](https://githu
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -836,9 +806,6 @@ Implementation at: [src/operators/gsblookup.h](https://github.com/SpiderLabs/Mod
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -913,9 +880,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 - If a value is provided that cannot be converted to an
@@ -966,9 +930,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -1043,9 +1004,6 @@ Implementation at: [src/operators/inspect_file.h](https://github.com/SpiderLabs/
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -1133,9 +1091,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -1196,9 +1151,6 @@ Implementation at: [src/operators/ip_match_from_file.h](https://github.com/Spide
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -1285,9 +1237,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -1371,9 +1320,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -1440,9 +1386,6 @@ Total of 3 tests for this operator. Available at: [noMatch.json](https://github.
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -1528,9 +1471,6 @@ Total of 6 tests for this operator. Available at: [pmFromFile.json](https://gith
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -1611,9 +1551,6 @@ Implementation at: [src/operators/rbl.h](https://github.com/SpiderLabs/ModSecuri
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -1746,9 +1683,6 @@ Total of 9 tests for this operator. Available at: [rx.json](https://github.com/S
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -1808,9 +1742,6 @@ Implementation at: [src/operators/str_eq.h](https://github.com/SpiderLabs/ModSec
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -1866,9 +1797,6 @@ Implementation at: [src/operators/str_match.h](https://github.com/SpiderLabs/Mod
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -1929,9 +1857,6 @@ Total of 3 tests for this operator. Available at: [unconditionalMatch.json](http
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -2022,9 +1947,6 @@ Total of 8 tests for this operator. Available at: [validateByteRange.json](https
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -2102,9 +2024,6 @@ Implementation at: [src/operators/validate_dtd.h](https://github.com/SpiderLabs/
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -2160,9 +2079,6 @@ Implementation at: [src/operators/validate_hash.h](https://github.com/SpiderLabs
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -2229,9 +2145,6 @@ Implementation at: [src/operators/validate_schema.h](https://github.com/SpiderLa
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -2325,9 +2238,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -2418,9 +2328,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
@@ -2518,9 +2425,6 @@ _Showing the first 10 tests
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -2577,9 +2481,6 @@ Implementation at: [src/operators/verify_cpf.h](https://github.com/SpiderLabs/Mo
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -2651,9 +2552,6 @@ Implementation at: [src/operators/verify_ssn.h](https://github.com/SpiderLabs/Mo
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 
@@ -2726,9 +2624,6 @@ Total of 7 tests for this operator. Available at: [within.json](https://github.c
 </details>
 
 
-<details><summary>Regression Tests</summary>
-
-</details>
 
 
 #### Notes
