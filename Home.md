@@ -294,6 +294,9 @@ Total of 3 tests for this operator. Available at: [detectSQLi.json](https://gith
 
 | Input | Parameter | Result |
 |:----:|:---:|:---:|
+</details>
+
+
 
 
 
@@ -358,6 +361,9 @@ Total of 3 tests for this operator. Available at: [detectXSS.json](https://githu
 
 | Input | Parameter | Result |
 |:----:|:---:|:---:|
+</details>
+
+
 
 
 
