@@ -42,8 +42,6 @@ Operators
 
 ## BeginsWith
 
-#### Description
-
 Returns true if the parameter string is found at the beginning of the
 input. Macro expansion is performed on the parameter string before
 comparison.
@@ -114,8 +112,6 @@ Total of 6 tests for this operator. Available at: [beginsWith.json](https://gith
 
 
 ## Contains
-
-#### Description
 
 Returns true if the parameter string is found anywhere in the input.
 Macro expansion is performed on the parameter string before comparison.
@@ -193,8 +189,6 @@ Total of 10 tests for this operator. Available at: [contains.json](https://githu
 
 
 ## ContainsWord
-
-#### Description
 
 Returns true if the parameter string (with word boundaries) is found
 anywhere in the input. Macro expansion is performed on the parameter
@@ -276,8 +270,6 @@ _Showing the first 10 tests
 
 ## DetectSQLi
 
-#### Description
-
 Returns true if SQL injection payload is found. This operator uses
 LibInjection to detect SQLi attacks.
 
@@ -344,8 +336,6 @@ Total of 3 tests for this operator. Available at: [detectSQLi.json](https://gith
 
 ## DetectXSS
 
-#### Description
-
 Returns true if XSS injection is found. This operator uses LibInjection
 to detect XSS attacks.
 
@@ -410,8 +400,6 @@ Total of 3 tests for this operator. Available at: [detectXSS.json](https://githu
 
 
 ## EndsWith
-
-#### Description
 
 Returns true if the parameter string is found at the end of the input.
 Macro expansion is performed on the parameter string before comparison.
@@ -482,8 +470,6 @@ Total of 7 tests for this operator. Available at: [endsWith.json](https://github
 
 
 ## Eq
-
-#### Description
 
 Performs numerical comparison and returns true if the input value is
 equal to the provided parameter. Macro expansion is performed on the
@@ -566,8 +552,6 @@ _Showing the first 10 tests
 
 ## FuzzyHash
 
-#### Description
-
 The fuzzyHash operator uses the ssdeep, which is a program for
 computing context triggered piecewise hashes (CTPH). Also called fuzzy
 hashes, CTPH can match inputs that have homologies. Such inputs have
@@ -628,8 +612,6 @@ Implementation at: [src/operators/fuzzy_hash.h](https://github.com/SpiderLabs/Mo
 
 
 ## Ge
-
-#### Description
 
 Performs numerical comparison and returns true if the input value is
 greater than or equal to the provided parameter. Macro expansion is
@@ -712,8 +694,6 @@ _Showing the first 10 tests
 
 
 ## GeoLookup
-
-#### Description
 
 Performs a geolocation lookup using the IP address in input against the
 geolocation database previously configured using SecGeoLookupDb. If the
@@ -798,8 +778,6 @@ Total of 5 tests for this operator. Available at: [geoLookup.json](https://githu
 
 ## GsbLookup
 
-#### Description
-
 Performs a local lookup of Google's Safe Browsing using URLs in input
 against the GSB database previously configured using SecGsbLookupDb.
 When combined with capture operator it will save the matched url into
@@ -858,8 +836,6 @@ Implementation at: [src/operators/gsblookup.h](https://github.com/SpiderLabs/Mod
 
 
 ## Gt
-
-#### Description
 
 Performs numerical comparison and returns true if the input value is
 greater than the operator parameter. Macro expansion is performed on
@@ -983,8 +959,6 @@ _Showing the first 10 tests
 
 ## InspectFile
 
-#### Description
-
 Executes an external program for every variable in the target list. The
 contents of the variable is provided to the script as the first
 parameter on the command line. The program must be specified as the
@@ -1056,8 +1030,6 @@ Implementation at: [src/operators/inspect_file.h](https://github.com/SpiderLabs/
 
 
 ## IpMatch
-
-#### Description
 
 Performs a fast ipv4 or ipv6 match of REMOTE_ADDR variable data. Can
 handle the following formats:
@@ -1144,8 +1116,6 @@ _Showing the first 10 tests
 
 ## IpMatchFromFile
 
-#### Description
-
 Performs a fast ipv4 or ipv6 match of REMOTE_ADDR variable, loading
 data from a file. Can handle the following formats:
 
@@ -1212,8 +1182,6 @@ an abort, when the remote content could not be retrieved.
 
 
 ## Le
-
-#### Description
 
 Performs numerical comparison and returns true if the input value is
 less than or equal to the operator parameter. Macro expansion is
@@ -1296,8 +1264,6 @@ _Showing the first 10 tests
 
 ## Lt
 
-#### Description
-
 Performs numerical comparison and returns true if the input value is less
 than to the operator parameter. Macro expansion is performed on the
 parameter string before comparison.
@@ -1379,8 +1345,6 @@ _Showing the first 10 tests
 
 ## NoMatch
 
-#### Description
-
 Will force the rule to always return false.
 
 
@@ -1438,8 +1402,6 @@ Total of 3 tests for this operator. Available at: [noMatch.json](https://github.
 
 
 ## PmFromFile
-
-#### Description
 
 Performs a case-insensitive match of the provided phrases against the
 desired input value. The operator uses a set-based matching algorithm
@@ -1545,8 +1507,6 @@ complete example in the example.
 
 ## RblProvider
 
-#### Description
-
 Looks up the input value in the RBL (real-time block list) given as
 parameter. The parameter can be an IPv4 address or a hostname.
 
@@ -1614,8 +1574,6 @@ in.
 
 
 ## Rx
-
-#### Description
 
 Performs a regular expression match of the pattern provided
 as parameter. This is the default operator; the rules that do not
@@ -1741,8 +1699,6 @@ Total of 9 tests for this operator. Available at: [rx.json](https://github.com/S
 
 ## StrEq
 
-#### Description
-
 Performs a string comparison and returns true if the parameter string is
 identical to the input string. Macro expansion is performed on the
 parameter string before comparison.
@@ -1794,8 +1750,6 @@ Implementation at: [src/operators/str_eq.h](https://github.com/SpiderLabs/ModSec
 
 
 ## StrMatch
-
-#### Description
 
 Performs a string match of the provided word against the desired
 input value. The operator uses the pattern matching Boyer-Moore-Horspool
@@ -1849,8 +1803,6 @@ Implementation at: [src/operators/str_match.h](https://github.com/SpiderLabs/Mod
 
 
 ## UnconditionalMatch
-
-#### Description
 
 Will force the rule to always return true. This is similar to SecAction
 however all actions that occur as a result of a rule matching will fire
@@ -1909,8 +1861,6 @@ Total of 3 tests for this operator. Available at: [unconditionalMatch.json](http
 
 
 ## ValidateByteRange
-
-#### Description
 
 Validates that the byte values used in input fall into the range
 specified by the operator parameter. This operator matches on an
@@ -2012,8 +1962,6 @@ they are checked for a valid range.
 
 ## ValidateDTD
 
-#### Description
-
 Validates the XML DOM tree against the supplied DTD. The DOM tree
 must have been built previously using the XML request body processor.
 This operator matches when the validation fails.
@@ -2082,8 +2030,6 @@ Implementation at: [src/operators/validate_dtd.h](https://github.com/SpiderLabs/
 
 ## ValidateHash
 
-#### Description
-
 Validates REQUEST_URI that contains data protected by the hash engine.
 
 
@@ -2131,8 +2077,6 @@ Implementation at: [src/operators/validate_hash.h](https://github.com/SpiderLabs
 
 
 ## ValidateSchema
-
-#### Description
 
 Validates the XML DOM tree against the supplied XML Schema. The DOM tree
 must have been built previously using the XML request body processor.
@@ -2202,8 +2146,6 @@ Implementation at: [src/operators/validate_schema.h](https://github.com/SpiderLa
 
 
 ## ValidateUrlEncoding
-
-#### Description
 
 Validates the URL-encoded characters in the provided input string.
 
@@ -2290,8 +2232,6 @@ _Showing the first 10 tests
 
 
 ## ValidateUtf8Encoding
-
-#### Description
 
 Check whether the input is a valid UTF-8 string.
 
@@ -2393,8 +2333,6 @@ you can verify the request URI using @validateUtf8Encoding.
 
 ## VerifyCC
 
-#### Description
-
 Detects credit card numbers in input. This operator will first use the
 supplied regular expression to perform an initial match, following up
 with the Luhn algorithm calculation to minimize false positives.
@@ -2478,8 +2416,6 @@ _Showing the first 10 tests
 
 ## VerifyCPF
 
-#### Description
-
 Detects CPF numbers (Brazilian social number) in input. This operator
 will first use the supplied regular expression to perform an initial
 match, following up with an algorithm calculation to minimize false
@@ -2533,8 +2469,6 @@ Implementation at: [src/operators/verify_cpf.h](https://github.com/SpiderLabs/Mo
 
 
 ## VerifySSN
-
-#### Description
 
 Detects US social security numbers (SSN) in input. This operator will
 first use the supplied regular expression to perform an initial match,
@@ -2604,8 +2538,6 @@ Implementation at: [src/operators/verify_ssn.h](https://github.com/SpiderLabs/Mo
 
 
 ## Within
-
-#### Description
 
 Returns true if the input value (the needle) is found anywhere within
 the @within parameter (the haystack). Macro expansion is performed on
