@@ -1968,7 +1968,7 @@ Total of 8 tests for this operator. Available at: [validateByteRange.json](https
 | _null_ | 0-255 | False |
 | TestCase | _null_ | True |
 | TestCase | xxx | True |
-|   | xxx | False |
+|  | xxx | False |
 | abcdefghi | 0-255 | False |
 | abcdefghi | 97-105 | False |
 | abcdefghij | 97-105 | True |
