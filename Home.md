@@ -36,105 +36,139 @@ Operators
  - [VerifySSN](#verifyssn)
  - [Within](#within)
 Variables
- - [ARGS_COMBINED_SIZE](#args_combined_size)
- - [ARGS_GET_NAMES](#args_get_names)
- - [ARGS_GET](#args_get)
- - [ARGS_NAMES](#args_names)
- - [ARGS_POST_NAMES](#args_post_names)
- - [ARGS_POST](#args_post)
- - [ARGS](#args)
- - [AUTH_TYPE](#auth_type)
- - [DURATION](#duration)
- - [ENV](#env)
- - [FILES_COMBINED_SIZE](#files_combined_size)
- - [FILES_NAMES](#files_names)
- - [FILES_SIZES](#files_sizes)
- - [FILES_TMP_CONTENT](#files_tmp_content)
- - [FILES_TMPNAMES](#files_tmpnames)
- - [FILES](#files)
- - [FULL_REQUEST](#full_request)
- - [FULL_REQUEST_LENGTH](#full_request_length)
- - [GEO](#geo)
- - [HIGHEST_SEVERITY](#highest_severity)
- - [INBOUND_DATA_ERROR](#inbound_data_error)
- - [MATCHED_VAR](#matched_var)
- - [MATCHED_VAR_NAME](#matched_var_name)
- - [MATCHED_VARS_NAMES](#matched_vars_names)
- - [MATCHED_VARS](#matched_vars)
- - [MODSEC_BUILD](#modsec_build)
- - [MULTIPART_FILENAME](#multipart_filename)
- - [MULTIPART_NAME](#multipart_name)
- - [](#)
- - [](#)
- - [MULTIPART_CRLF_LF_LINES](#multipart_crlf_lf_lines)
- - [MULTIPART_DATA_AFTER](#multipart_data_after)
- - [MULTIPART_DATA_BEFORE](#multipart_data_before)
- - [MULTIPART_FILE_LIMIT_EXCEEDED](#multipart_file_limit_exceeded)
- - [MULTIPART_HEADER_FOLDING](#multipart_header_folding)
- - [MULTIPART_INVALID_HEADER_FOLDING](#multipart_invalid_header_folding)
- - [MULTIPART_INVALID_PART](#multipart_invalid_part)
- - [MULTIPART_INVALID_QUOTING](#multipart_invalid_quoting)
- - [MULTIPART_LF_LINE](#multipart_lf_line)
- - [MULTIPART_MISSING_SEMICOLON](#multipart_missing_semicolon)
- - [MULTIPART_STRICT_ERROR](#multipart_strict_error)
- - [MULTIPART_UNMATCHED_BOUNDARY](#multipart_unmatched_boundary)
- - [OUTBOUND_DATA_ERROR](#outbound_data_error)
- - [PATH_INFO](#path_info)
- - [QUERY_STRING](#query_string)
- - [REMOTE_ADDR](#remote_addr)
- - [REMOTE_HOST](#remote_host)
- - [REMOTE_PORT](#remote_port)
- - [REMOTE_USER](#remote_user)
- - [REQBODY_ERROR](#reqbody_error)
- - [REQBODY_ERROR_MSG](#reqbody_error_msg)
- - [REQBODY_PROCESSOR](#reqbody_processor)
- - [](#)
- - [ReqbodyProcessorErrorMsg](#reqbodyprocessorerrormsg)
- - [REQUEST_BASENAME](#request_basename)
- - [REQUEST_BODY](#request_body)
- - [REQUEST_BODY_LENGTH](#request_body_length)
- - [REQUEST_COOKIES_NAMES](#request_cookies_names)
- - [REQUEST_COOKIES](#request_cookies)
- - [REQUEST_FILENAME](#request_filename)
- - [REQUEST_HEADERS_NAMES](#request_headers_names)
- - [REQUEST_HEADERS](#request_headers)
- - [REQUEST_LINE](#request_line)
- - [](#)
- - [REQUEST_PROTOCOL](#request_protocol)
- - [REQUEST_URI](#request_uri)
- - [REQUEST_URI_RAW](#request_uri_raw)
- - [](#)
- - [RESPONSE_BODY](#response_body)
- - [RESPONSE_CONTENT_LENGTH](#response_content_length)
- - [RESPONSE_CONTENT_TYPE](#response_content_type)
- - [RESPONSE_HEADERS_NAMES](#response_headers_names)
- - [RESPONSE_HEADERS](#response_headers)
- - [RESPONSE_PROTOCOL](#response_protocol)
- - [RESPONSE_STATUS](#response_status)
- - [RULE](#rule)
- - [SERVER_ADDR](#server_addr)
- - [SERVER_NAME](#server_name)
- - [SERVER_PORT](#server_port)
- - [SESSIONID](#sessionid)
- - [SESSION](#session)
- - [STATUS](#status)
- - [TIME](#time)
- - [TIME_DAY](#time_day)
- - [TIME_EPOCH](#time_epoch)
- - [TIME_HOUR](#time_hour)
- - [TIME_MIN](#time_min)
- - [TIME_MON](#time_mon)
- - [TIME_SEC](#time_sec)
- - [TIME_WDAY](#time_wday)
- - [TIME_YEAR](#time_year)
- - [TX](#tx)
- - [UNIQUEID](#uniqueid)
- - [URLENCODED_ERROR](#urlencoded_error)
- - [USERID](#userid)
- - [USER](#user)
- - [WEBAPPID](#webappid)
- - [](#)
+ - [ArgsCombinedSize ARGS_COMBINED_SIZE](#argscombinedsize args_combined_size)
+ - [ArgsGetNames_DictElement ARGS_GET_NAMES](#argsgetnames_dictelement args_get_names)
+ - [ArgsGet_DictElement ARGS_GET](#argsget_dictelement args_get)
+ - [ArgsNames_DictElement ARGS_NAMES](#argsnames_dictelement args_names)
+ - [ArgsPostNames_DictElement ARGS_POST_NAMES](#argspostnames_dictelement args_post_names)
+ - [ArgsPost_DictElement ARGS_POST](#argspost_dictelement args_post)
+ - [Args_DictElement ARGS](#args_dictelement args)
+ - [AuthType AUTH_TYPE](#authtype auth_type)
+ - [Duration DURATION](#duration duration)
+ - [Env ENV](#env env)
+ - [FilesCombinedSize FILES_COMBINED_SIZE](#filescombinedsize files_combined_size)
+ - [FilesNames_DictElement FILES_NAMES](#filesnames_dictelement files_names)
+ - [FilesSizes_DictElement FILES_SIZES](#filessizes_dictelement files_sizes)
+ - [FilesTmpContent_DictElement FILES_TMP_CONTENT](#filestmpcontent_dictelement files_tmp_content)
+ - [FilesTmpNames_DictElement FILES_TMPNAMES](#filestmpnames_dictelement files_tmpnames)
+ - [Files_DictElement FILES](#files_dictelement files)
+ - [FullRequest FULL_REQUEST](#fullrequest full_request)
+ - [FullRequestLength FULL_REQUEST_LENGTH](#fullrequestlength full_request_length)
+ - [Geo_DictElement GEO](#geo_dictelement geo)
+ - [Global_DictElement GLOBAL](#global_dictelement global)
+ - [HighestSeverity HIGHEST_SEVERITY](#highestseverity highest_severity)
+ - [InboundDataError INBOUND_DATA_ERROR](#inbounddataerror inbound_data_error)
+ - [Ip_DictElement IP](#ip_dictelement ip)
+ - [MatchedVar MATCHED_VAR](#matchedvar matched_var)
+ - [MatchedVarName MATCHED_VAR_NAME](#matchedvarname matched_var_name)
+ - [MatchedVarsNames_DictElement MATCHED_VARS_NAMES](#matchedvarsnames_dictelement matched_vars_names)
+ - [MatchedVars_DictElement MATCHED_VARS](#matchedvars_dictelement matched_vars)
+ - [ModsecBuild MODSEC_BUILD](#modsecbuild modsec_build)
+ - [MultiPartFileName_DictElement MULTIPART_FILENAME](#multipartfilename_dictelement multipart_filename)
+ - [MultiPartName_DictElement MULTIPART_NAME](#multipartname_dictelement multipart_name)
+ - [MultipartBoundaryQuoted MULTIPART_BOUNDARY_QUOTED](#multipartboundaryquoted multipart_boundary_quoted)
+ - [MultipartBoundaryWhiteSpace MULTIPART_BOUNDARY_WHITESPACE](#multipartboundarywhitespace multipart_boundary_whitespace)
+ - [MultipartCrlfLFLines MULTIPART_CRLF_LF_LINES](#multipartcrlflflines multipart_crlf_lf_lines)
+ - [MultipartDateAfter MULTIPART_DATA_AFTER](#multipartdateafter multipart_data_after)
+ - [MultipartDateBefore MULTIPART_DATA_BEFORE](#multipartdatebefore multipart_data_before)
+ - [MultipartFileLimitExceeded MULTIPART_FILE_LIMIT_EXCEEDED](#multipartfilelimitexceeded multipart_file_limit_exceeded)
+ - [MultipartHeaderFolding MULTIPART_HEADER_FOLDING](#multipartheaderfolding multipart_header_folding)
+ - [MultipartInvalidHeaderFolding MULTIPART_INVALID_HEADER_FOLDING](#multipartinvalidheaderfolding multipart_invalid_header_folding)
+ - [MultipartInvalidPart MULTIPART_INVALID_PART](#multipartinvalidpart multipart_invalid_part)
+ - [MultipartInvalidQuoting MULTIPART_INVALID_QUOTING](#multipartinvalidquoting multipart_invalid_quoting)
+ - [MultipartLFLine MULTIPART_LF_LINE](#multipartlfline multipart_lf_line)
+ - [MultipartMissingSemicolon MULTIPART_MISSING_SEMICOLON](#multipartmissingsemicolon multipart_missing_semicolon)
+ - [MultipartStrictError MULTIPART_STRICT_ERROR](#multipartstricterror multipart_strict_error)
+ - [MultipartUnmatchedBoundary MULTIPART_UNMATCHED_BOUNDARY](#multipartunmatchedboundary multipart_unmatched_boundary)
+ - [OutboundDataError OUTBOUND_DATA_ERROR](#outbounddataerror outbound_data_error)
+ - [PathInfo PATH_INFO](#pathinfo path_info)
+ - [QueryString QUERY_STRING](#querystring query_string)
+ - [RemoteAddr REMOTE_ADDR](#remoteaddr remote_addr)
+ - [RemoteHost REMOTE_HOST](#remotehost remote_host)
+ - [RemotePort REMOTE_PORT](#remoteport remote_port)
+ - [RemoteUser REMOTE_USER](#remoteuser remote_user)
+ - [ReqbodyError REQBODY_ERROR](#reqbodyerror reqbody_error)
+ - [ReqbodyErrorMsg REQBODY_ERROR_MSG](#reqbodyerrormsg reqbody_error_msg)
+ - [ReqbodyProcessor REQBODY_PROCESSOR](#reqbodyprocessor reqbody_processor)
+ - [ReqbodyProcessorError REQBODY_PROCESSOR_ERROR](#reqbodyprocessorerror reqbody_processor_error)
+ - [ReqbodyProcessorErrorMsg PROCESSOR_ERROR_MSG](#reqbodyprocessorerrormsg processor_error_msg)
+ - [RequestBasename REQUEST_BASENAME](#requestbasename request_basename)
+ - [RequestBody REQUEST_BODY](#requestbody request_body)
+ - [RequestBodyLength REQUEST_BODY_LENGTH](#requestbodylength request_body_length)
+ - [RequestCookiesNames_DictElement REQUEST_COOKIES_NAMES](#requestcookiesnames_dictelement request_cookies_names)
+ - [RequestCookies_DictElement REQUEST_COOKIES](#requestcookies_dictelement request_cookies)
+ - [RequestFilename REQUEST_FILENAME](#requestfilename request_filename)
+ - [RequestHeadersNames_DictElement REQUEST_HEADERS_NAMES](#requestheadersnames_dictelement request_headers_names)
+ - [RequestHeaders_DictElement REQUEST_HEADERS](#requestheaders_dictelement request_headers)
+ - [RequestLine REQUEST_LINE](#requestline request_line)
+ - [RequestMethod REQUEST_METHOD](#requestmethod request_method)
+ - [RequestProtocol REQUEST_PROTOCOL](#requestprotocol request_protocol)
+ - [RequestURI REQUEST_URI](#requesturi request_uri)
+ - [RequestURIRaw REQUEST_URI_RAW](#requesturiraw request_uri_raw)
+ - [Resource_DictElement RESOURCE](#resource_dictelement resource)
+ - [ResponseBody RESPONSE_BODY](#responsebody response_body)
+ - [ResponseContentLength RESPONSE_CONTENT_LENGTH](#responsecontentlength response_content_length)
+ - [ResponseContentType RESPONSE_CONTENT_TYPE](#responsecontenttype response_content_type)
+ - [ResponseHeadersNames_DictElement RESPONSE_HEADERS_NAMES](#responseheadersnames_dictelement response_headers_names)
+ - [ResponseHeaders_DictElement RESPONSE_HEADERS](#responseheaders_dictelement response_headers)
+ - [ResponseProtocol RESPONSE_PROTOCOL](#responseprotocol response_protocol)
+ - [ResponseStatus RESPONSE_STATUS](#responsestatus response_status)
+ - [Rule_DictElement RULE](#rule_dictelement rule)
+ - [ServerAddr SERVER_ADDR](#serveraddr server_addr)
+ - [ServerName SERVER_NAME](#servername server_name)
+ - [ServerPort SERVER_PORT](#serverport server_port)
+ - [SessionID SESSIONID](#sessionid sessionid)
+ - [Session_DictElement SESSION](#session_dictelement session)
+ - [Status STATUS](#status status)
+ - [Time TIME](#time time)
+ - [TimeDay TIME_DAY](#timeday time_day)
+ - [TimeEpoch TIME_EPOCH](#timeepoch time_epoch)
+ - [TimeHour TIME_HOUR](#timehour time_hour)
+ - [TimeMin TIME_MIN](#timemin time_min)
+ - [TimeMon TIME_MON](#timemon time_mon)
+ - [TimeSec TIME_SEC](#timesec time_sec)
+ - [TimeWDay TIME_WDAY](#timewday time_wday)
+ - [TimeYear TIME_YEAR](#timeyear time_year)
+ - [Tx_DictElement TX](#tx_dictelement tx)
+ - [UniqueID UNIQUEID](#uniqueid uniqueid)
+ - [UrlEncodedError URLENCODED_ERROR](#urlencodederror urlencoded_error)
+ - [UserID USERID](#userid userid)
+ - [User_DictElement USER](#user_dictelement user)
+ - [WebAppId WEBAPPID](#webappid webappid)
+ - [XML_NoDictElement ](#xml_nodictelement )
 Actions
+ - [Accuracy](#accuracy)
+ - [AuditLogParts](#auditlogparts)
+ - [Capture](#capture)
+ - [Deny](#deny)
+ - [Exec](#exec)
+ - [InitCol](#initcol)
+ - [Log](#log)
+ - [LogData](#logdata)
+ - [Maturity](#maturity)
+ - [Msg](#msg)
+ - [NoLog](#nolog)
+ - [NormalisePathWin](#normalisepathwin)
+ - [Pass](#pass)
+ - [RequestBodyAccess](#requestbodyaccess)
+ - [RequestBodyProcessorJSON](#requestbodyprocessorjson)
+ - [RequestBodyProcessorXML](#requestbodyprocessorxml)
+ - [Rev](#rev)
+ - [RuleEngine](#ruleengine)
+ - [RuleRemoveById](#ruleremovebyid)
+ - [RuleRemoveByTag](#ruleremovebytag)
+ - [RuleRemoveTargetById](#ruleremovetargetbyid)
+ - [RuleRemoveTargetByTag](#ruleremovetargetbytag)
+ - [SetRSC](#setrsc)
+ - [SetSID](#setsid)
+ - [SetUID](#setuid)
+ - [SetVar](#setvar)
+ - [Skip](#skip)
+ - [SkipAfter](#skipafter)
+ - [Tag](#tag)
+ - [Utf8ToUnicode](#utf8tounicode)
+ - [Ver](#ver)
+ - [XmlNS](#xmlns)
 
 
 
@@ -1968,7 +2002,7 @@ Total of 8 tests for this operator. Available at: [validateByteRange.json](https
 | _null_ | 0-255 | False |
 | TestCase | _null_ | True |
 | TestCase | xxx | True |
-|  | xxx | False |
+|   | xxx | False |
 | abcdefghi | 0-255 | False |
 | abcdefghi | 97-105 | False |
 | abcdefghij | 97-105 | True |
@@ -2669,7 +2703,7 @@ Implementation at: [src/variables/args_combined_size.h](https://github.com/Spide
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -2692,7 +2726,7 @@ Implementation at: [src/variables/args_get_names.h](https://github.com/SpiderLab
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-08-23 | [9069a45](https://github.com/SpiderLabs/ModSecurity/commit/9069a453e5baaef3293b58c80aa1d22e0a4962ef) | v3.0.0-rc1~8 | [@zimmerle](https://github.com/zimmerle) | Revert "Treating ARGS_NAMES as an array instead of scalar" |
@@ -2717,7 +2751,7 @@ Implementation at: [src/variables/args_get.h](https://github.com/SpiderLabs/ModS
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -2747,7 +2781,7 @@ Implementation at: [src/variables/args_names.h](https://github.com/SpiderLabs/Mo
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-08-23 | [9069a45](https://github.com/SpiderLabs/ModSecurity/commit/9069a453e5baaef3293b58c80aa1d22e0a4962ef) | v3.0.0-rc1~8 | [@zimmerle](https://github.com/zimmerle) | Revert "Treating ARGS_NAMES as an array instead of scalar" |
@@ -2774,7 +2808,7 @@ Implementation at: [src/variables/args_post_names.h](https://github.com/SpiderLa
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-08-23 | [9069a45](https://github.com/SpiderLabs/ModSecurity/commit/9069a453e5baaef3293b58c80aa1d22e0a4962ef) | v3.0.0-rc1~8 | [@zimmerle](https://github.com/zimmerle) | Revert "Treating ARGS_NAMES as an array instead of scalar" |
@@ -2800,7 +2834,7 @@ Implementation at: [src/variables/args_post.h](https://github.com/SpiderLabs/Mod
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -2862,7 +2896,7 @@ Implementation at: [src/variables/args.h](https://github.com/SpiderLabs/ModSecur
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -2890,7 +2924,7 @@ Implementation at: [src/variables/auth_type.h](https://github.com/SpiderLabs/Mod
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -2914,7 +2948,7 @@ Implementation at: [src/variables/duration.h](https://github.com/SpiderLabs/ModS
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -2963,7 +2997,7 @@ Implementation at: [src/variables/env.h](https://github.com/SpiderLabs/ModSecuri
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-02-02 | [de7c5c8](https://github.com/SpiderLabs/ModSecurity/commit/de7c5c89bb20e366b624c21b8fc66adf0301974a) | v3.0.1~54 | [@zimmerle](https://github.com/zimmerle) | Using shared var for variables names |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -3004,7 +3038,7 @@ Implementation at: [src/variables/files_combined_size.h](https://github.com/Spid
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3031,7 +3065,7 @@ Implementation at: [src/variables/files_names.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -3059,7 +3093,7 @@ Implementation at: [src/variables/files_sizes.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -3086,7 +3120,7 @@ Implementation at: [src/variables/files_tmp_content.h](https://github.com/Spider
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -3114,7 +3148,7 @@ Implementation at: [src/variables/files_tmp_names.h](https://github.com/SpiderLa
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -3144,7 +3178,7 @@ Implementation at: [src/variables/files.h](https://github.com/SpiderLabs/ModSecu
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -3173,7 +3207,7 @@ Implementation at: [src/variables/full_request.h](https://github.com/SpiderLabs/
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3199,7 +3233,7 @@ Implementation at: [src/variables/full_request_length.h](https://github.com/Spid
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3241,8 +3275,33 @@ Implementation at: [src/variables/geo.h](https://github.com/SpiderLabs/ModSecuri
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
+2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
+2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
+2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
+</details>
+
+
+
+
+
+## GLOBAL
+
+
+
+ <details><summary>Version history</summary>
+
+Implementation at: [src/variables/global.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/variables/global.h) and [src/variables/global.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/variables/global.cc)
+
+
+| Date | Ref | Tag | Author | Commit summary |
+|:----:|:---:|:---:|:------:|:-------------- |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
+2018-02-02 | [de7c5c8](https://github.com/SpiderLabs/ModSecurity/commit/de7c5c89bb20e366b624c21b8fc66adf0301974a) | v3.0.1~54 | [@zimmerle](https://github.com/zimmerle) | Using shared var for variables names |
+2018-01-28 | [6f7fdd9](https://github.com/SpiderLabs/ModSecurity/commit/6f7fdd9493428d68403c8f599948d1a4c75262ea) | v3.0.1~55 | [@zimmerle](https://github.com/zimmerle) | Using direct variable access instead m_collections |
+2018-01-27 | [f17af95](https://github.com/SpiderLabs/ModSecurity/commit/f17af957281b0598e6cbec26bdc4212389079de4) | v3.0.1~57 | [@zimmerle](https://github.com/zimmerle) | Using RunTimeString on setvar action |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -3271,7 +3330,7 @@ Implementation at: [src/variables/highest_severity.h](https://github.com/SpiderL
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-02-02 | [de7c5c8](https://github.com/SpiderLabs/ModSecurity/commit/de7c5c89bb20e366b624c21b8fc66adf0301974a) | v3.0.1~54 | [@zimmerle](https://github.com/zimmerle) | Using shared var for variables names |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -3314,11 +3373,37 @@ Implementation at: [src/variables/inbound_data_error.h](https://github.com/Spide
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
 2017-01-19 | [ecbf292](https://github.com/SpiderLabs/ModSecurity/commit/ecbf292f6dc4ffaf70d0f5c0021bab83674b0005) | v3.0.0-rc1~176 | [@zimmerle](https://github.com/zimmerle) | Adds first PoC for the operator offset feature |
+</details>
+
+
+
+
+
+## IP
+
+
+
+ <details><summary>Version history</summary>
+
+Implementation at: [src/variables/ip.h](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/variables/ip.h) and [src/variables/ip.cc](https://github.com/SpiderLabs/ModSecurity/blob/v3/master/src/variables/ip.cc)
+
+
+| Date | Ref | Tag | Author | Commit summary |
+|:----:|:---:|:---:|:------:|:-------------- |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
+2018-02-02 | [de7c5c8](https://github.com/SpiderLabs/ModSecurity/commit/de7c5c89bb20e366b624c21b8fc66adf0301974a) | v3.0.1~54 | [@zimmerle](https://github.com/zimmerle) | Using shared var for variables names |
+2018-01-28 | [6f7fdd9](https://github.com/SpiderLabs/ModSecurity/commit/6f7fdd9493428d68403c8f599948d1a4c75262ea) | v3.0.1~55 | [@zimmerle](https://github.com/zimmerle) | Using direct variable access instead m_collections |
+2018-01-27 | [f17af95](https://github.com/SpiderLabs/ModSecurity/commit/f17af957281b0598e6cbec26bdc4212389079de4) | v3.0.1~57 | [@zimmerle](https://github.com/zimmerle) | Using RunTimeString on setvar action |
+2017-10-30 | [9369efc](https://github.com/SpiderLabs/ModSecurity/commit/9369efcb90229a8e5a4eb410f7d7db0691c56f62) | v3.0.0~29 | [@zimmerle](https://github.com/zimmerle) | Adds support to the collection RESOURCE |
+2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
+2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
+2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 </details>
 
 
@@ -3346,7 +3431,7 @@ Implementation at: [src/variables/matched_var.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3376,7 +3461,7 @@ Implementation at: [src/variables/matched_var_name.h](https://github.com/SpiderL
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -3405,7 +3490,7 @@ Implementation at: [src/variables/matched_vars_names.h](https://github.com/Spide
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -3433,7 +3518,7 @@ Implementation at: [src/variables/matched_vars.h](https://github.com/SpiderLabs/
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -3462,7 +3547,7 @@ Implementation at: [src/variables/modsec_build.h](https://github.com/SpiderLabs/
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -3495,7 +3580,7 @@ Implementation at: [src/variables/multipart_file_name.h](https://github.com/Spid
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-01-10 | [2d892a3](https://github.com/SpiderLabs/ModSecurity/commit/2d892a3176633bb24860c20e838c6922110320e0) | v3.0.1~62 | [@zimmerle](https://github.com/zimmerle) | Adds support for multipart vars on the parser |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
@@ -3519,7 +3604,7 @@ Implementation at: [src/variables/multipart_name.h](https://github.com/SpiderLab
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-01-10 | [2d892a3](https://github.com/SpiderLabs/ModSecurity/commit/2d892a3176633bb24860c20e838c6922110320e0) | v3.0.1~62 | [@zimmerle](https://github.com/zimmerle) | Adds support for multipart vars on the parser |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
@@ -3531,6 +3616,8 @@ Implementation at: [src/variables/multipart_name.h](https://github.com/SpiderLab
 
 
 
+## MULTIPART_BOUNDARY_QUOTED
+
 
 
  <details><summary>Version history</summary>
@@ -3540,7 +3627,7 @@ Implementation at: [src/variables/multipart_boundary_quoted.h](https://github.co
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-01-10 | [2d892a3](https://github.com/SpiderLabs/ModSecurity/commit/2d892a3176633bb24860c20e838c6922110320e0) | v3.0.1~62 | [@zimmerle](https://github.com/zimmerle) | Adds support for multipart vars on the parser |
 </details>
@@ -3548,6 +3635,8 @@ Implementation at: [src/variables/multipart_boundary_quoted.h](https://github.co
 
 
 
+
+## MULTIPART_BOUNDARY_WHITESPACE
 
 
 
@@ -3558,7 +3647,7 @@ Implementation at: [src/variables/multipart_boundary_whitespace.h](https://githu
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-01-10 | [2d892a3](https://github.com/SpiderLabs/ModSecurity/commit/2d892a3176633bb24860c20e838c6922110320e0) | v3.0.1~62 | [@zimmerle](https://github.com/zimmerle) | Adds support for multipart vars on the parser |
 </details>
@@ -3587,7 +3676,7 @@ Implementation at: [src/variables/multipart_crlf_lf_lines.h](https://github.com/
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3608,7 +3697,7 @@ Implementation at: [src/variables/multipart_data_after.h](https://github.com/Spi
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3630,7 +3719,7 @@ Implementation at: [src/variables/multipart_data_before.h](https://github.com/Sp
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-01-10 | [2d892a3](https://github.com/SpiderLabs/ModSecurity/commit/2d892a3176633bb24860c20e838c6922110320e0) | v3.0.1~62 | [@zimmerle](https://github.com/zimmerle) | Adds support for multipart vars on the parser |
 </details>
@@ -3650,7 +3739,7 @@ Implementation at: [src/variables/multipart_file_limit_exceeded.h](https://githu
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3672,7 +3761,7 @@ Implementation at: [src/variables/multipart_header_folding.h](https://github.com
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3694,7 +3783,7 @@ Implementation at: [src/variables/multipart_invalid_header_folding.h](https://gi
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3716,7 +3805,7 @@ Implementation at: [src/variables/multipart_invalid_part.h](https://github.com/S
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-01-10 | [2d892a3](https://github.com/SpiderLabs/ModSecurity/commit/2d892a3176633bb24860c20e838c6922110320e0) | v3.0.1~62 | [@zimmerle](https://github.com/zimmerle) | Adds support for multipart vars on the parser |
 </details>
@@ -3736,7 +3825,7 @@ Implementation at: [src/variables/multipart_invalid_quoting.h](https://github.co
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3758,7 +3847,7 @@ Implementation at: [src/variables/multipart_lf_line.h](https://github.com/Spider
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-01-10 | [2d892a3](https://github.com/SpiderLabs/ModSecurity/commit/2d892a3176633bb24860c20e838c6922110320e0) | v3.0.1~62 | [@zimmerle](https://github.com/zimmerle) | Adds support for multipart vars on the parser |
 </details>
@@ -3778,7 +3867,7 @@ Implementation at: [src/variables/multipart_missing_semicolon.h](https://github.
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-01-10 | [2d892a3](https://github.com/SpiderLabs/ModSecurity/commit/2d892a3176633bb24860c20e838c6922110320e0) | v3.0.1~62 | [@zimmerle](https://github.com/zimmerle) | Adds support for multipart vars on the parser |
 </details>
@@ -3859,7 +3948,7 @@ Implementation at: [src/variables/outbound_data_error.h](https://github.com/Spid
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3887,7 +3976,7 @@ Implementation at: [src/variables/path_info.h](https://github.com/SpiderLabs/Mod
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3914,7 +4003,7 @@ Implementation at: [src/variables/query_string.h](https://github.com/SpiderLabs/
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3940,7 +4029,7 @@ Implementation at: [src/variables/remote_addr.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -3971,7 +4060,7 @@ Implementation at: [src/variables/remote_host.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4000,7 +4089,7 @@ Implementation at: [src/variables/remote_port.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4030,7 +4119,7 @@ Implementation at: [src/variables/remote_user.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-11-13 | [3fb71f3](https://github.com/SpiderLabs/ModSecurity/commit/3fb71f32d835480bad8a496c2ad422f6432b4ecc) | v3.0.0~12 | [@zimmerle](https://github.com/zimmerle) | Coding style fixes |
 2017-08-27 | [7ac6bf7](https://github.com/SpiderLabs/ModSecurity/commit/7ac6bf7241768021c5bd83c144122cbfd159c1cb) | v3.0.0-rc1~4 | [@zimmerle](https://github.com/zimmerle) | Fix memory issues while resolving variables |
@@ -4074,7 +4163,7 @@ Implementation at: [src/variables/reqbody_error.h](https://github.com/SpiderLabs
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4101,7 +4190,7 @@ Implementation at: [src/variables/reqbody_error_msg.h](https://github.com/Spider
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4129,7 +4218,7 @@ Implementation at: [src/variables/reqbody_processor.h](https://github.com/Spider
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4139,6 +4228,8 @@ Implementation at: [src/variables/reqbody_processor.h](https://github.com/Spider
 
 
 
+
+## REQBODY_PROCESSOR_ERROR
 
 
 
@@ -4149,7 +4240,7 @@ Implementation at: [src/variables/reqbody_processor_error.h](https://github.com/
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4160,7 +4251,7 @@ Implementation at: [src/variables/reqbody_processor_error.h](https://github.com/
 
 
 
-## ReqbodyProcessorErrorMsg
+## PROCESSOR_ERROR_MSG
 
 
 
@@ -4171,7 +4262,7 @@ Implementation at: [src/variables/reqbody_processor_error_msg.h](https://github.
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4203,7 +4294,7 @@ Implementation at: [src/variables/request_base_name.h](https://github.com/Spider
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4232,7 +4323,7 @@ Implementation at: [src/variables/request_body.h](https://github.com/SpiderLabs/
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4255,7 +4346,7 @@ Implementation at: [src/variables/request_body_length.h](https://github.com/Spid
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4283,7 +4374,7 @@ Implementation at: [src/variables/request_cookies_names.h](https://github.com/Sp
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -4312,7 +4403,7 @@ Implementation at: [src/variables/request_cookies.h](https://github.com/SpiderLa
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
@@ -4342,7 +4433,7 @@ Implementation at: [src/variables/request_file_name.h](https://github.com/Spider
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4368,7 +4459,7 @@ Implementation at: [src/variables/request_headers_names.h](https://github.com/Sp
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-10-20 | [c4fcb36](https://github.com/SpiderLabs/ModSecurity/commit/c4fcb36f4cdd941fca413f85f7ff8603f257a3d9) | v3.0.0~38 | [@zimmerle](https://github.com/zimmerle) | Fix log while displaying the name of a dict selection by regex |
 2017-08-23 | [9069a45](https://github.com/SpiderLabs/ModSecurity/commit/9069a453e5baaef3293b58c80aa1d22e0a4962ef) | v3.0.0-rc1~8 | [@zimmerle](https://github.com/zimmerle) | Revert "Treating ARGS_NAMES as an array instead of scalar" |
@@ -4402,7 +4493,7 @@ Implementation at: [src/variables/request_headers.h](https://github.com/SpiderLa
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -4430,7 +4521,7 @@ Implementation at: [src/variables/request_line.h](https://github.com/SpiderLabs/
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4440,6 +4531,8 @@ Implementation at: [src/variables/request_line.h](https://github.com/SpiderLabs/
 
 
 
+
+## REQUEST_METHOD
 
 
 This variable holds the request method used in the transaction.
@@ -4454,7 +4547,7 @@ Implementation at: [src/variables/request_method.h](https://github.com/SpiderLab
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4480,7 +4573,7 @@ Implementation at: [src/variables/request_protocol.h](https://github.com/SpiderL
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4511,7 +4604,7 @@ Implementation at: [src/variables/request_uri.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4541,7 +4634,7 @@ Implementation at: [src/variables/request_uri_raw.h](https://github.com/SpiderLa
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4552,6 +4645,8 @@ Implementation at: [src/variables/request_uri_raw.h](https://github.com/SpiderLa
 
 
 
+## RESOURCE
+
 
 
  <details><summary>Version history</summary>
@@ -4561,7 +4656,7 @@ Implementation at: [src/variables/resource.h](https://github.com/SpiderLabs/ModS
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-02-02 | [de7c5c8](https://github.com/SpiderLabs/ModSecurity/commit/de7c5c89bb20e366b624c21b8fc66adf0301974a) | v3.0.1~54 | [@zimmerle](https://github.com/zimmerle) | Using shared var for variables names |
 2018-01-28 | [6f7fdd9](https://github.com/SpiderLabs/ModSecurity/commit/6f7fdd9493428d68403c8f599948d1a4c75262ea) | v3.0.1~55 | [@zimmerle](https://github.com/zimmerle) | Using direct variable access instead m_collections |
@@ -4592,7 +4687,7 @@ Implementation at: [src/variables/response_body.h](https://github.com/SpiderLabs
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4621,7 +4716,7 @@ Implementation at: [src/variables/response_content_length.h](https://github.com/
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4648,7 +4743,7 @@ Implementation at: [src/variables/response_content_type.h](https://github.com/Sp
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4675,7 +4770,7 @@ Implementation at: [src/variables/response_headers_names.h](https://github.com/S
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-08-23 | [9069a45](https://github.com/SpiderLabs/ModSecurity/commit/9069a453e5baaef3293b58c80aa1d22e0a4962ef) | v3.0.0-rc1~8 | [@zimmerle](https://github.com/zimmerle) | Revert "Treating ARGS_NAMES as an array instead of scalar" |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -4707,7 +4802,7 @@ Implementation at: [src/variables/response_headers.h](https://github.com/SpiderL
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -4732,7 +4827,7 @@ Implementation at: [src/variables/response_protocol.h](https://github.com/Spider
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4761,7 +4856,7 @@ Implementation at: [src/variables/response_status.h](https://github.com/SpiderLa
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4786,7 +4881,7 @@ Implementation at: [src/variables/rule.h](https://github.com/SpiderLabs/ModSecur
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -4821,7 +4916,7 @@ Implementation at: [src/variables/server_addr.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4849,7 +4944,7 @@ Implementation at: [src/variables/server_name.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4876,7 +4971,7 @@ Implementation at: [src/variables/server_port.h](https://github.com/SpiderLabs/M
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4900,7 +4995,7 @@ Implementation at: [src/variables/session_id.h](https://github.com/SpiderLabs/Mo
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -4941,7 +5036,7 @@ Implementation at: [src/variables/session.h](https://github.com/SpiderLabs/ModSe
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-02-02 | [de7c5c8](https://github.com/SpiderLabs/ModSecurity/commit/de7c5c89bb20e366b624c21b8fc66adf0301974a) | v3.0.1~54 | [@zimmerle](https://github.com/zimmerle) | Using shared var for variables names |
 2018-01-28 | [6f7fdd9](https://github.com/SpiderLabs/ModSecurity/commit/6f7fdd9493428d68403c8f599948d1a4c75262ea) | v3.0.1~55 | [@zimmerle](https://github.com/zimmerle) | Using direct variable access instead m_collections |
@@ -4966,7 +5061,7 @@ Implementation at: [src/variables/status.h](https://github.com/SpiderLabs/ModSec
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 </details>
@@ -4990,7 +5085,7 @@ Implementation at: [src/variables/time.h](https://github.com/SpiderLabs/ModSecur
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -5028,7 +5123,7 @@ Implementation at: [src/variables/time_day.h](https://github.com/SpiderLabs/ModS
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -5061,7 +5156,7 @@ Implementation at: [src/variables/time_epoch.h](https://github.com/SpiderLabs/Mo
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -5098,7 +5193,7 @@ Implementation at: [src/variables/time_hour.h](https://github.com/SpiderLabs/Mod
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -5135,7 +5230,7 @@ Implementation at: [src/variables/time_min.h](https://github.com/SpiderLabs/ModS
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -5172,7 +5267,7 @@ Implementation at: [src/variables/time_mon.h](https://github.com/SpiderLabs/ModS
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -5208,7 +5303,7 @@ Implementation at: [src/variables/time_sec.h](https://github.com/SpiderLabs/ModS
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -5245,7 +5340,7 @@ Implementation at: [src/variables/time_wday.h](https://github.com/SpiderLabs/Mod
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-31 | [e95efa0](https://github.com/SpiderLabs/ModSecurity/commit/e95efa05cc251685dc2005f4428177965678a8e8) | v3.0.0-rc1~167 | [@zimmerle](https://github.com/zimmerle) | Fix assorted memory and static analysis errors |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
@@ -5282,7 +5377,7 @@ Implementation at: [src/variables/time_year.h](https://github.com/SpiderLabs/Mod
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2016-12-27 | [a7f465c](https://github.com/SpiderLabs/ModSecurity/commit/a7f465cf3aab56c085560a99fcda6defbed81868) | v3.0.0-rc1~210 | [@zimmerle](https://github.com/zimmerle) | Avoids string copy by working with pointers while resolving variables |
@@ -5329,7 +5424,7 @@ Implementation at: [src/variables/tx.h](https://github.com/SpiderLabs/ModSecurit
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-02-02 | [de7c5c8](https://github.com/SpiderLabs/ModSecurity/commit/de7c5c89bb20e366b624c21b8fc66adf0301974a) | v3.0.1~54 | [@zimmerle](https://github.com/zimmerle) | Using shared var for variables names |
 2018-01-28 | [6f7fdd9](https://github.com/SpiderLabs/ModSecurity/commit/6f7fdd9493428d68403c8f599948d1a4c75262ea) | v3.0.1~55 | [@zimmerle](https://github.com/zimmerle) | Using direct variable access instead m_collections |
@@ -5365,7 +5460,7 @@ Implementation at: [src/variables/unique_id.h](https://github.com/SpiderLabs/Mod
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -5391,7 +5486,7 @@ Implementation at: [src/variables/url_encoded_error.h](https://github.com/Spider
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -5421,7 +5516,7 @@ Implementation at: [src/variables/user_id.h](https://github.com/SpiderLabs/ModSe
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-01-26 | [f2d149f](https://github.com/SpiderLabs/ModSecurity/commit/f2d149fc5f200e2e87783ca1aa240ff08fd69f34) | v3.0.0-rc1~170 | [@zimmerle](https://github.com/zimmerle) | Extends the direct access model to other collections |
 2017-01-20 | [c1f11ab](https://github.com/SpiderLabs/ModSecurity/commit/c1f11ab4e5462f72aaf21e8e642769cec9fac75a) | v3.0.0-rc1~173 | [@zimmerle](https://github.com/zimmerle) | Cosmetics: assorted fixes on the coding style |
@@ -5443,7 +5538,7 @@ Implementation at: [src/variables/user.h](https://github.com/SpiderLabs/ModSecur
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-02-02 | [de7c5c8](https://github.com/SpiderLabs/ModSecurity/commit/de7c5c89bb20e366b624c21b8fc66adf0301974a) | v3.0.1~54 | [@zimmerle](https://github.com/zimmerle) | Using shared var for variables names |
 2018-01-28 | [6f7fdd9](https://github.com/SpiderLabs/ModSecurity/commit/6f7fdd9493428d68403c8f599948d1a4c75262ea) | v3.0.1~55 | [@zimmerle](https://github.com/zimmerle) | Using direct variable access instead m_collections |
@@ -5467,7 +5562,7 @@ Implementation at: [src/variables/web_app_id.h](https://github.com/SpiderLabs/Mo
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2017-11-13 | [3fb71f3](https://github.com/SpiderLabs/ModSecurity/commit/3fb71f32d835480bad8a496c2ad422f6432b4ecc) | v3.0.0~12 | [@zimmerle](https://github.com/zimmerle) | Coding style fixes |
 2017-11-08 | [23cf656](https://github.com/SpiderLabs/ModSecurity/commit/23cf656f931b4ce3b7504157c9be9a0be2df061a) | v3.0.0~14 | [@zimmerle](https://github.com/zimmerle) | Adds support to WEBAPPID variable |
@@ -5545,7 +5640,7 @@ Implementation at: [src/variables/xml.h](https://github.com/SpiderLabs/ModSecuri
 
 | Date | Ref | Tag | Author | Commit summary |
 |:----:|:---:|:---:|:------:|:-------------- |
-2018-04-10 | [a8f2e07](https://github.com/SpiderLabs/ModSecurity/commit/a8f2e07cae2b351335bcc6d6903066e5bc1f90da) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
+2018-04-10 | [f0bf07f](https://github.com/SpiderLabs/ModSecurity/commit/f0bf07ff037d9e352045124bf877cc2e9189388e) | v3/master | [@zimmerle](https://github.com/zimmerle) | Adds embedded documentation to variables |
 2018-02-21 | [ac10078](https://github.com/SpiderLabs/ModSecurity/commit/ac100785d1d7e82bbf522e6e06feec5bea243028) | v3.0.1~50 | [@zimmerle](https://github.com/zimmerle) | Fix compilation issue while xml is disabled |
 2018-02-02 | [eeec7ef](https://github.com/SpiderLabs/ModSecurity/commit/eeec7efb68adbe1f3ddae7bac06702f53bd5ee1e) | v3.0.1~53 | [@zimmerle](https://github.com/zimmerle) | Renames collection::Variable to VariableValue |
 2018-02-02 | [de7c5c8](https://github.com/SpiderLabs/ModSecurity/commit/de7c5c89bb20e366b624c21b8fc66adf0301974a) | v3.0.1~54 | [@zimmerle](https://github.com/zimmerle) | Using shared var for variables names |
@@ -5568,5 +5663,592 @@ Implementation at: [src/variables/xml.h](https://github.com/SpiderLabs/ModSecuri
 
 
 
+
+
+## Accuracy
+
+    Specifies the relative accuracy level of the rule related to false
+    positives/negatives. The value is a string based on a numeric scale (1-9
+    where 9 is very strong and 1 has many false positives).
+
+    = SecRule REQUEST_FILENAME|ARGS_NAMES|ARGS|XML:/* "\bgetparentfolder\b" \
+    "phase:2,ver:'CRS/2.2.4,accuracy:'9',maturity:'9',capture,t:none,t:htmlEntityDecode,t:compressWhiteSpace,t:lowercase,ctl:auditLogParts=+E,block,msg:'Cross-site Scripting (XSS) Attack',id:'958016',tag:'WEB_ATTACK/XSS',tag:'WASCTC/WASC-8',tag:'WASCTC/WASC-22',tag:'OWASP_TOP_10/A2',tag:'OWASP_AppSensor/IE1',tag:'PCI/6.5.1',logdata:'% \
+{TX.0}',severity:'2',setvar:'tx.msg=%{rule.msg}',setvar:tx.xss_score=+%{tx.critical_anomaly_score},setvar:tx.anomaly_score=+%{tx.critical_anomaly_score},setvar:tx.%{rule.id}-WEB_ATTACK/XSS-%{matched_var_name}=%{tx.0}"
+
+#### Details
+
+    
+
+
+## AuditLogParts
+
+Changes ModSecurity configuration on transient, per-transaction basis. Any
+changes made using this action will affect only the transaction in which
+the action is executed. The default configuration, as well as the other
+transactions running in parallel, will be unaffected.
+
+
+None
+
+#### Details
+
+None
+
+
+## Capture
+
+  When used together with the regular expression operator (@rx), the capture
+  action will create copies of the regular expression captures and place
+  them into the transaction variable collection.
+
+  Up to 10 captures will be copied on a successful pattern match, each with a
+  name consisting of a digit from 0 to 9. The TX.0 variable always contains
+  the entire area that the regular expression matched. All the other
+  variables contain the captured values, in the order in which the capturing
+  parentheses appear in the regular expression.
+
+  = SecRule REQUEST_BODY "^username=(\w{25,})" phase:2,capture,t:none,chain,id:105
+SecRule TX:1 "(?:(?:a(dmin|nonymous)))"
+
+#### Details
+
+  
+
+
+## Deny
+
+Stops rule processing and intercepts transaction.
+
+= SecRule REQUEST_HEADERS:User-Agent "nikto" "log,deny,id:107,msg:'Nikto Scanners Identified'"
+
+
+#### Details
+
+None
+
+
+## Exec
+
+Executes an external script/binary supplied as parameter. If the parameter
+supplied to exec is a Lua script (detected by the .lua extension) the
+script will be processed internally. This means you will get direct access
+to the internal request context from the script. Please read the
+SecRuleScript documentation for more details on how to write Lua scripts.
+
+The exec action is executed independently from any disruptive actions
+specified. External scripts will always be called with no parameters. Some
+transaction information will be placed in environment variables. All the
+usual CGI environment variables will be there. You should be aware that
+forking a threaded process results in all threads being replicated in the
+new process. Forking can therefore incur larger overhead in a
+multithreaded deployment. The script you execute must write something
+(anything) to stdout; if it doesn’t, ModSecurity will assume that the
+script failed, and will record the failure.
+
+
+# Run external program on rule match 
+= SecRule REQUEST_URI "^/cgi-bin/script\.pl" "phase:2,id:112,t:none,t:lowercase,t:normalizePath,block,\ exec:/usr/local/apache/bin/test.sh"
+
+# Run Lua script on rule match 
+= SecRule ARGS:p attack "phase:2,id:113,block,exec:/usr/local/apache/conf/exec.lua"
+
+
+#### Details
+
+None
+
+
+## InitCol
+
+Initializes a named persistent collection, either by loading data from
+storage or by creating a new collection in memory.
+
+Collections are loaded into memory on-demand, when the initcol action is
+executed. A collection will be persisted only if a change was made to it
+in the course of transaction processing.
+
+
+The following example initiates IP address tracking, which is best done in phase 1:
+
+
+#### Details
+
+None
+
+
+## Log
+
+Indicates that a successful match of the rule needs to be logged.
+
+This action will log matches to the Web Server error log file and the
+ModSecurity audit log.
+
+
+= SecAction phase:1,id:117,pass,initcol:ip=%{REMOTE_ADDR},log
+
+
+#### Details
+
+None
+
+
+## LogData
+
+Logs a data fragment as part of the alert message.
+
+The logdata information appears in the error and/or audit log files. Macro
+expansion is performed, so you may use variable names such as %{TX.0} or
+%{MATCHED_VAR}. The information is properly escaped for use with logging
+of binary data.
+
+
+= SecRule ARGS:p "@rx <script>" "phase:2,id:118,log,pass,logdata:%{MATCHED_VAR}"
+
+
+#### Details
+
+None
+
+
+## Maturity
+
+    Specifies the relative maturity level of the rule related to the length of
+    time a rule has been public and the amount of testing it has received. The
+    value is a string based on a numeric scale (1-9 where 9 is extensively
+    tested and 1 is a brand new experimental rule).
+
+Example
+
+
+    = SecRule REQUEST_FILENAME|ARGS_NAMES|ARGS|XML:/* "\bgetparentfolder\b" \
+    "phase:2,ver:'CRS/2.2.4,accuracy:'9',maturity:'9',capture,t:none,t:htmlEntityDecode,t:compressWhiteSpace,t:lowercase,ctl:auditLogParts=+E,block,msg:'Cross-site Scripting (XSS) Attack',id:'958016',tag:'WEB_ATTACK/XSS',tag:'WASCTC/WASC-8',tag:'WASCTC/WASC-22',tag:'OWASP_TOP_10/A2',tag:'OWASP_AppSensor/IE1',tag:'PCI/6.5.1',logdata:'% \
+{TX.0}',severity:'2',setvar:'tx.msg=%{rule.msg}',setvar:tx.xss_score=+%{tx.critical_anomaly_score},setvar:tx.anomaly_score=+%{tx.critical_anomaly_score},setvar:tx.%{rule.id}-WEB_ATTACK/XSS-%{matched_var_name}=%{tx.0}"
+
+Details
+
+
+    
+
+
+## Msg
+
+Assigns a custom message to the rule or chain in which it appears. The
+message will be logged along with every alert.
+
+Note: The msg information appears in the error and/or audit log files and is not sent back to the client in response headers.
+
+
+= SecRule &REQUEST_HEADERS:Host "@eq 0" "log,id:60008,severity:2,msg:'Request Missing a Host Header'"
+
+
+#### Details
+
+None
+
+
+## NoLog
+
+Prevents rule matches from appearing in both the error and audit logs.
+
+Although nolog implies noauditlog, you can override the former by using
+nolog,auditlog.
+
+
+= SecRule REQUEST_HEADERS:User-Agent "Test" allow,nolog,id:121
+
+
+#### Details
+
+None
+
+
+## NormalisePathWin
+
+Transformation
+
+Same as normalizePath, but first converts backslash characters to forward slashes.
+
+
+#### Details
+
+None
+
+
+## Pass
+
+Continues processing with the next rule in spite of a successful match.
+
+
+= SecRule REQUEST_HEADERS:User-Agent "Test" "log,pass,id:122"
+
+When using pass with a SecRule with multiple targets, all variables will
+be inspected and all non-disruptive actions trigger for every match. In the
+following example, the TX.test variable will be incremented once for every
+request parameter:
+
+# Set TX.test to zero 
+= SecAction "phase:2,nolog,pass,setvar:TX.test=0,id:123"
+
+# Increment TX.test for every request parameter 
+= SecRule ARGS "test" "phase:2,log,pass,setvar:TX.test=+1,id:124"
+
+
+#### Details
+
+None
+
+
+## RequestBodyAccess
+
+Changes ModSecurity configuration on transient, per-transaction basis. Any
+changes made using this action will affect only the transaction in which
+the action is executed. The default configuration, as well as the other
+transactions running in parallel, will be unaffected.
+
+
+None
+
+#### Details
+
+None
+
+
+## RequestBodyProcessorJSON
+
+Changes ModSecurity configuration on transient, per-transaction basis. Any
+changes made using this action will affect only the transaction in which
+the action is executed. The default configuration, as well as the other
+transactions running in parallel, will be unaffected.
+
+
+None
+
+#### Details
+
+None
+
+
+## RequestBodyProcessorXML
+
+Changes ModSecurity configuration on transient, per-transaction basis. Any
+changes made using this action will affect only the transaction in which
+the action is executed. The default configuration, as well as the other
+transactions running in parallel, will be unaffected.
+
+
+None
+
+#### Details
+
+None
+
+
+## Rev
+
+Specifies rule revision. It is useful in combination with the id action to
+provide an indication that a rule has been changed.
+
+Note: This action is used in combination with the id action to allow the
+same rule ID to be used after changes take place but to still provide some
+indication the rule changed
+
+
+= SecRule REQUEST_FILENAME|ARGS_NAMES|ARGS|XML:/* "(?:(?:[\;\|\`]\W*?\bcc|\b(wget|curl))\b|\/cc(?:[\'\"\|\;\`\-\s]|$))" \
+                "phase:2,rev:'2.1.3',capture,t:none,t:normalizePath,t:lowercase,ctl:auditLogParts=+E,block,msg:'System Command Injection',id:'950907',tag:'WEB_ATTACK/COMMAND_INJECTION',tag:'WASCTC/WASC-31',tag:'OWASP_TOP_10/A1',tag:'PCI/6.5.2',logdata:'%{TX.0}',severity:'2',setvar:'tx.msg=%{rule.msg}',setvar:tx.anomaly_score=+%{tx.critical_anomaly_score},setvar:tx.command_injection_score=+%{tx.critical_anomaly_score},setvar:tx.%{rule.id}-WEB_ATTACK/COMMAND_INJECTION-%{matched_var_name}=%{tx.0},skipAfter:END_COMMAND_INJECTION1"
+
+#### Details
+
+None
+
+
+## RuleEngine
+
+Changes ModSecurity configuration on transient, per-transaction basis. Any
+changes made using this action will affect only the transaction in which
+the action is executed. The default configuration, as well as the other
+transactions running in parallel, will be unaffected.
+
+
+None
+
+#### Details
+
+None
+
+
+## RuleRemoveById
+
+Changes ModSecurity configuration on transient, per-transaction basis. Any
+changes made using this action will affect only the transaction in which
+the action is executed. The default configuration, as well as the other
+transactions running in parallel, will be unaffected.
+
+
+None
+
+#### Details
+
+None
+
+
+## RuleRemoveByTag
+
+Changes ModSecurity configuration on transient, per-transaction basis. Any
+changes made using this action will affect only the transaction in which
+the action is executed. The default configuration, as well as the other
+transactions running in parallel, will be unaffected.
+
+
+None
+
+#### Details
+
+None
+
+
+## RuleRemoveTargetById
+
+Changes ModSecurity configuration on transient, per-transaction basis. Any
+changes made using this action will affect only the transaction in which
+the action is executed. The default configuration, as well as the other
+transactions running in parallel, will be unaffected.
+
+
+None
+
+#### Details
+
+None
+
+
+## RuleRemoveTargetByTag
+
+Changes ModSecurity configuration on transient, per-transaction basis. Any
+changes made using this action will affect only the transaction in which
+the action is executed. The default configuration, as well as the other
+transactions running in parallel, will be unaffected.
+
+
+None
+
+#### Details
+
+None
+
+
+## SetRSC
+
+Special-purpose action that initializes the RESOURCE collection using a key
+provided as parameter.
+
+This action understands application namespaces (configured using
+SecWebAppId), and will use one if it is configured.
+
+
+= SecAction "phase:1,pass,id:3,log,setrsc:'abcd1234'"
+
+
+#### Details
+
+None
+
+
+## SetSID
+
+Special-purpose action that initializes the SESSION collection using the
+session token provided as parameter.
+
+Note: After the initialization takes place, the variable SESSION will be
+available for use in the subsequent rules. This action understands
+application namespaces (configured using SecWebAppId), and will use one if
+it is configured.
+
+Setsid takes an individual variable, not a collection. Variables within an
+action, such as setsid, use the format [collection].[variable] .
+
+
+# Initialise session variables using the session cookie value 
+= SecRule REQUEST_COOKIES:PHPSESSID !^$ "nolog,pass,id:138,setsid:%{REQUEST_COOKIES.PHPSESSID}"
+
+
+#### Details
+
+None
+
+
+## SetUID
+
+Special-purpose action that initializes the USER collection using the
+username provided as parameter.
+
+After initialization takes place, the variable USERID will be available for
+use in the subsequent rules. This action understands application namespaces
+(configured using SecWebAppId), and will use one if it is configured.
+
+
+= SecRule ARGS:username ".*" "phase:2,id:137,t:none,pass,nolog,noauditlog,capture,setvar:session.username=%{TX.0},setuid:%{TX.0}"
+
+
+#### Details
+
+None
+
+
+## SetVar
+
+    Creates, removes, or updates a variable. Variable names are
+    case-insensitive.
+
+Example
+
+
+    To create a variable and set its value to 1 (usually used for setting flags), use: setvar:TX.score
+
+    To create a variable and initialize it at the same time, use: setvar:TX.score=10
+
+    To remove a variable, prefix the name with an exclamation mark: setvar:!TX.score
+
+    To increase or decrease variable value, use + and - characters in front of a numerical value: setvar:TX.score=+5
+
+    Example from OWASP CRS:
+    = SecRule REQUEST_FILENAME|ARGS_NAMES|ARGS|XML:/* "\bsys\.user_catalog\b" \
+        "phase:2,rev:'2.1.3',capture,t:none,t:urlDecodeUni,t:htmlEntityDecode,t:lowercase,t:replaceComments,t:compressWhiteSpace,ctl:auditLogParts=+E, \
+block,msg:'Blind SQL Injection Attack',id:'959517',tag:'WEB_ATTACK/SQL_INJECTION',tag:'WASCTC/WASC-19',tag:'OWASP_TOP_10/A1',tag:'OWASP_AppSensor/CIE1', \
+tag:'PCI/6.5.2',logdata:'%{TX.0}',severity:'2',setvar:'tx.msg=%{rule.msg}',setvar:tx.sql_injection_score=+%{tx.critical_anomaly_score}, \
+setvar:tx.anomaly_score=+%{tx.critical_anomaly_score},setvar:tx.%{rule.id}-WEB_ATTACK/SQL_INJECTION-%{matched_var_name}=%{tx.0}"
+
+    Note: When used in a chain this action will be executed when an individual
+    rule matches and not the entire chain.This means that
+
+    = SecRule REQUEST_FILENAME "@contains /test.php" "chain,id:7,phase:1,t:none,nolog,setvar:tx.auth_attempt=+1" 
+    = SecRule ARGS_POST:action "@streq login" "t:none"
+
+    will increment every time that test.php is visited (regardless of the
+    parameters submitted). If the desired goal is to set the variable only if
+    the entire rule matches, it should be included in the last rule of the
+    chain. For instance:
+
+    = SecRule REQUEST_FILENAME "@streq test.php" "chain,id:7,phase:1,t:none,nolog"
+    = SecRule ARGS_POST:action "@streq login" "t:none,setvar:tx.auth_attempt=+1"
+
+Details
+
+
+    
+
+
+## Skip
+
+Skips one or more rules (or chains) on successful match.
+
+The skip action works only within the current processing phase and not
+necessarily in the order in which the rules appear in the configuration
+file. If you place a phase 2 rule after a phase 1 rule that uses skip, it
+will not skip over the phase 2 rule. It will skip over the next phase 1
+rule that follows it in the phase.
+
+
+# Require Accept header, but not from access from the localhost 
+= SecRule REMOTE_ADDR "^127\.0\.0\.1$" "phase:1,skip:1,id:141" 
+
+# This rule will be skipped over when REMOTE_ADDR is 127.0.0.1 
+= SecRule &REQUEST_HEADERS:Accept "@eq 0" "phase:1,id:142,deny,msg:'Request Missing an Accept Header'"
+
+
+#### Details
+
+None
+
+
+## SkipAfter
+
+Skips one or more rules (or chains) on a successful match, resuming rule
+execution with the first rule that follows the rule (or marker created by
+SecMarker) with the provided ID.
+
+
+The following rules implement the same logic as the skip example, but using skipAfter:
+
+# Require Accept header, but not from access from the localhost 
+= SecRule REMOTE_ADDR "^127\.0\.0\.1$" "phase:1,id:143,skipAfter:IGNORE_LOCALHOST" 
+
+# This rule will be skipped over when REMOTE_ADDR is 127.0.0.1 
+= SecRule &REQUEST_HEADERS:Accept "@eq 0" "phase:1,deny,id:144,msg:'Request Missing an Accept Header'" 
+= SecMarker IGNORE_LOCALHOST
+
+The skipAfter action works only within the current processing phase and not
+necessarily the order in which the rules appear in the configuration file.
+If you place a phase 2 rule after a phase 1 rule that uses skip, it will
+not skip over the phase 2 rule. It will skip over the next phase 1 rule
+that follows it in the phase.
+
+
+#### Details
+
+None
+
+
+## Tag
+
+Assigns a tag (category) to a rule or a chain.
+
+The tag information appears along with other rule metadata. The purpose of
+the tagging mechanism to allow easy automated categorization of events.
+Multiple tags can be specified on the same rule. Use forward slashes to
+create a hierarchy of categories (as in the example).
+
+
+None
+
+#### Details
+
+None
+
+
+## Utf8ToUnicode
+
+Transformation
+
+Converts all UTF-8 characters sequences to Unicode. This help input
+normalization specially for non-english languages minimizing
+false-positives and false-negatives.
+
+
+#### Details
+
+None
+
+
+## Ver
+
+    Specifies the rule set version.
+
+Example
+
+
+    = SecRule REQUEST_FILENAME|ARGS_NAMES|ARGS|XML:/* "\bgetparentfolder\b" \
+    "phase:2,ver:'CRS/2.2.4,capture,t:none,t:htmlEntityDecode,t:compressWhiteSpace,t:lowercase,ctl:auditLogParts=+E,block,msg:'Cross-site Scripting (XSS) Attack',id:'958016',tag:'WEB_ATTACK/XSS',tag:'WASCTC/WASC-8',tag:'WASCTC/WASC-22',tag:'OWASP_TOP_10/A2',tag:'OWASP_AppSensor/IE1',tag:'PCI/6.5.1',logdata:'% \
+{TX.0}',severity:'2',setvar:'tx.msg=%{rule.msg}',setvar:tx.xss_score=+%{tx.critical_anomaly_score},setvar:tx.anomaly_score=+%{tx.critical_anomaly_score},setvar:tx.%{rule.id}-WEB_ATTACK/XSS-%{matched_var_name}=%{tx.0}"
+
+Details
+
+
+    
+
+
+## XmlNS
+
+Configures an XML namespace, which will be used in the execution of XPath
+expressions.
+
+
+= SecRule REQUEST_HEADERS:Content-Type "text/xml" "phase:1,id:147,pass,ctl:requestBodyProcessor=XML,ctl:requestBodyAccess=On, \
+xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+= SecRule XML:/soap:Envelope/soap:Body/q1:getInput/id() "123" phase:2,deny,id:148
+
+
+#### Details
+
+None
 
 
